@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026 Golf Outing Guide — Quail Ridge Golf Club</title>
+  <meta name="description" content="Plan your next corporate golf outing at Quail Ridge Golf Club in Ada, Michigan. Custom packages, championship course, full-service dining. Request a quote today.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0c1829',
+            'navy-light': '#132238',
+            gold: '#c5a55a',
+            'gold-light': '#d4b96e',
+            cream: '#f5f0e8',
+          },
+          fontFamily: {
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .hero-bg {
+      background: linear-gradient(to bottom, rgba(12,24,41,0.4), rgba(12,24,41,0.7)),
+        url('https://d2xsxph8kpxj0f.cloudfront.net/310519663475687824/iYbikBQSW28WwY2JQnBvcQ/QRGC-101_7bbddf39.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+    .cta-bg {
+      background: linear-gradient(to bottom, rgba(12,24,41,0.6), rgba(12,24,41,0.85)),
+        url('https://d2xsxph8kpxj0f.cloudfront.net/310519663475687824/iYbikBQSW28WwY2JQnBvcQ/QRGC-260_486b96c7.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+    .menu-tab.active { background-color: #c5a55a; color: #0c1829; }
+    .menu-panel { display: none; }
+    .menu-panel.active { display: block; }
+    .diamond::before { content: '◆'; color: #c5a55a; margin-right: 0.5rem; font-size: 0.5rem; vertical-align: middle; }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: #c5a55a;
+      box-shadow: 0 0 0 2px rgba(197,165,90,0.3);
+    }
+    @media (max-width: 768px) {
+      .hero-bg { min-height: 80vh; }
+    }
+  </style>
+</head>
+<body class="bg-navy text-white font-sans">
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="fixed top-0 w-full bg-navy/95 backdrop-blur-sm z-50 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between h-16">
+      <a href="#" class="font-serif italic text-xl text-gold tracking-wide">Quail Ridge Golf Club</a>
+      <button id="mobile-menu-btn" class="md:hidden text-white">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <div class="hidden md:flex items-center gap-6 text-xs tracking-[0.2em] uppercase font-medium">
+        <a href="#packages" class="hover:text-gold transition">Packages</a>
+        <a href="#menu" class="hover:text-gold transition">Menu</a>
+        <a href="#drinks" class="hover:text-gold transition">Drinks</a>
+        <a href="#addons" class="hover:text-gold transition">Add-Ons</a>
+        <a href="#venue" class="hover:text-gold transition">Venue</a>
+        <a href="#details" class="hover:text-gold transition">Details</a>
+        <a href="#inquire" class="bg-gold text-navy px-4 py-2 hover:bg-gold-light transition font-semibold">Inquire</a>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-navy border-t border-white/10 px-4 pb-4">
+      <div class="flex flex-col gap-3 pt-3 text-sm tracking-wider uppercase">
+        <a href="#packages" class="hover:text-gold py-1" onclick="closeMobile()">Packages</a>
+        <a href="#menu" class="hover:text-gold py-1" onclick="closeMobile()">Menu</a>
+        <a href="#drinks" class="hover:text-gold py-1" onclick="closeMobile()">Drinks</a>
+        <a href="#addons" class="hover:text-gold py-1" onclick="closeMobile()">Add-Ons</a>
+        <a href="#venue" class="hover:text-gold py-1" onclick="closeMobile()">Venue</a>
+        <a href="#details" class="hover:text-gold py-1" onclick="closeMobile()">Details</a>
+        <a href="#inquire" class="bg-gold text-navy px-4 py-2 text-center font-semibold" onclick="closeMobile()">Inquire</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero-bg min-h-screen flex items-center justify-center text-center px-4 pt-16">
+    <div class="max-w-3xl">
+      <p class="text-xs tracking-[0.3em] uppercase text-gold mb-4">Quail Ridge Golf Club</p>
+      <h1 class="font-serif text-5xl sm:text-7xl font-bold mb-2 leading-tight">2026 Golf</h1>
+      <h1 class="font-serif italic text-5xl sm:text-7xl text-gold mb-8 leading-tight">Outing Guide</h1>
+      <p class="text-white/80 text-lg max-w-xl mx-auto mb-10 leading-relaxed">An unforgettable day on the course, tailored to your group — from the first tee to the final toast.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#packages" class="border border-white/40 px-8 py-3 text-sm tracking-[0.15em] uppercase hover:bg-white/10 transition">View Packages</a>
+        <a href="#inquire" class="bg-gold/20 border border-gold/40 text-gold px-8 py-3 text-sm tracking-[0.15em] uppercase hover:bg-gold/30 transition">Inquire Now</a>
+      </div>
+      <p class="text-xs tracking-[0.2em] uppercase text-white/40 mt-12">Quail Ridge Golf Club &middot; Outing Inquiries Welcome</p>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="bg-navy py-20 px-4">
+    <div class="max-w-6xl mx-auto text-center">
+      <p class="text-xs tracking-[0.3em] uppercase text-gold mb-3">The Experience</p>
+      <h2 class="font-serif italic text-4xl sm:text-5xl mb-16">How Your Outing Works</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-5 gap-8">
+        <div>
+          <p class="font-serif italic text-4xl text-gold/40 mb-2">01</p>
+          <h3 class="font-semibold mb-2">Choose Your Package</h3>
+          <p class="text-white/60 text-sm leading-relaxed">Select one of our three curated outing packages — or contact our Head Golf Professional to build something fully custom.</p>
+        </div>
+        <div>
+          <p class="font-serif italic text-4xl text-gold/40 mb-2">02</p>
+          <h3 class="font-semibold mb-2">Secure Your Date</h3>
+          <p class="text-white/60 text-sm leading-relaxed">A signed contract and $500 deposit lock in your date. Weekend spots are limited to 2–3 outings per month.</p>
+        </div>
+        <div>
+          <p class="font-serif italic text-4xl text-gold/40 mb-2">03</p>
+          <h3 class="font-semibold mb-2">Customize & Add On</h3>
+          <p class="text-white/60 text-sm leading-relaxed">Enhance your event with venue upgrades, professional photography, drone footage, and more.</p>
+        </div>
+        <div>
+          <p class="font-serif italic text-4xl text-gold/40 mb-2">04</p>
+          <h3 class="font-semibold mb-2">Shotgun & Play</h3>
+          <p class="text-white/60 text-sm leading-relaxed">Weekend shotguns by 8:00 AM. Weekday shotguns by 9:30 AM. Ideal groups of 92–132 players.</p>
+        </div>
+        <div>
+          <p class="font-serif italic text-4xl text-gold/40 mb-2">05</p>
+          <h3 class="font-semibold mb-2">Dine & Celebrate</h3>
+          <p class="text-white/60 text-sm leading-relaxed">Enjoy your chosen meal — breakfast, on-course wraps, or a post-round buffet — in our beautiful clubhouse.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PACKAGES ============ -->
+  <section id="packages" class="bg-cream text-navy py-20 px-4">
+    <div class="max-w-6xl mx-auto text-center">
+      <p class="text-xs tracking-[0.3em] uppercase text-gold mb-3">Outing Packages</p>
+      <h2 class="font-serif italic text-4xl sm:text-5xl mb-4">Choose Your Experience</h2>
+      <p class="text-navy/60 max-w-2xl mx-auto mb-16 leading-relaxed">Each package includes golf, cart, and range. Golf rates are provided upon inquiry — contact our Head Golf Professional to discuss availability and pricing. All packages are fully customizable.</p>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+
+        <!-- The Ridge -->
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+          <div class="bg-navy text-white p-8 text-center">
+            <p class="text-xs tracking-[0.2em] uppercase text-gold mb-2">Package One</p>
+            <h3 class="font-serif italic text-3xl mb-2">The Ridge</h3>
+            <p class="text-white/70 text-sm italic">Classic outing for fundraisers, casual groups & first-timers</p>
+          </div>
+          <div class="p-6 text-left">
+            <p class="text-xs tracking-[0.2em] uppercase text-gold font-semibold mb-4">What's Included</p>
+            <ul class="space-y-3 text-sm text-navy/80">
+              <li class="diamond">18 holes with cart & complimentary driving range</li>
+              <li class="diamond"><strong>Breakfast:</strong> Donuts & Danishes — assorted donuts, muffins, danishes, coffee & juices</li>
+              <li class="diamond"><strong>On-Course Lunch:</strong> Deli Wraps — roasted turkey & shaved ham with chips & cookie</li>
+              <li class="diamond">2 Bronze Drink Tickets per player (domestic beer & non-alcoholic)</li>
+              <li class="diamond">Clubhouse rental with full setup & teardown</li>
+              <li class="diamond">Tournament administration & digital scoring on clubhouse TV</li>
+            </ul>
+            <div class="mt-8 pt-6 border-t text-center">
+              <p class="text-xs tracking-[0.2em] uppercase text-navy/50 mb-1">Food & Beverage Starting At</p>
+              <p class="font-serif text-4xl text-gold">$37<span class="text-base text-navy/50 font-sans">/player</span></p>
+              <p class="text-xs text-navy/40 mt-1">Golf rates provided upon inquiry.<br>+6% MI sales tax & 20% service charge on F&B.</p>
+            </div>
+            <a href="#inquire" onclick="preselectPackage('The Ridge')" class="block mt-6 border-2 border-navy text-navy text-center py-3 text-sm tracking-[0.15em] uppercase font-semibold hover:bg-navy hover:text-white transition">Request This Package</a>
+          </div>
+        </div>
+
+        <!-- The Fairway -->
+        <div class="bg-white rounded-lg shadow-xl overflow-hidden ring-2 ring-gold">
+          <div class="bg-gold text-navy text-center text-xs tracking-[0.2em] uppercase font-semibold py-2">Most Popular</div>
+          <div class="bg-navy text-white p-8 text-center">
+            <p class="text-xs tracking-[0.2em] uppercase text-gold mb-2">Package Two</p>
+            <h3 class="font-serif italic text-3xl mb-2">The Fairway</h3>
+            <p class="text-white/70 text-sm italic">Signature choice for corporate outings, charity tournaments & team events</p>
+          </div>
+          <div class="p-6 text-left">
+            <p class="text-xs tracking-[0.2em] uppercase text-gold font-semibold mb-4">What's Included</p>
+            <ul class="space-y-3 text-sm text-navy/80">
+              <li class="diamond">18 holes with cart & complimentary driving range</li>
+              <li class="diamond"><strong>Breakfast:</strong> Premium Continental — donuts, muffins, yogurt, fresh fruit, juices & coffee</li>
+              <li class="diamond"><strong>Post-Round Buffet:</strong> Choice of Classic Burgers & Chicken or Pulled Pork & Sloppy Joes (with pasta salad, chips & dessert)</li>
+              <li class="diamond">3 Silver Drink Tickets per player (any canned beverage)</li>
+              <li class="diamond">Clubhouse rental with full setup & teardown</li>
+              <li class="diamond"><strong>Golf Genius Live Mobile Scoring</strong> — real-time leaderboard & digital results</li>
+              <li class="diamond">Tournament administration</li>
+              <li class="diamond">1 Appetizer Tray (choice from full list, 100 servings)</li>
+            </ul>
+            <div class="mt-8 pt-6 border-t text-center">
+              <p class="text-xs tracking-[0.2em] uppercase text-navy/50 mb-1">Food & Beverage Starting At</p>
+              <p class="font-serif text-4xl text-gold">$55<span class="text-base text-navy/50 font-sans">/player</span></p>
+              <p class="text-xs text-navy/40 mt-1">Golf rates provided upon inquiry.<br>+6% MI sales tax & 20% service charge on F&B.</p>
+            </div>
+            <a href="#inquire" onclick="preselectPackage('The Fairway')" class="block mt-6 bg-gold text-navy text-center py-3 text-sm tracking-[0.15em] uppercase font-semibold hover:bg-gold-light transition">Request This Package</a>
+          </div>
+        </div>
+
+        <!-- The Championship -->
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+          <div class="bg-navy text-white p-8 text-center">
+            <p class="text-xs tracking-[0.2em] uppercase text-gold mb-2">Package Three</p>
+            <h3 class="font-serif italic text-3xl mb-2">The Championship</h3>
+            <p class="text-white/70 text-sm italic">Premium experience for VIP events, high-end corporate & signature tournaments</p>
+          </div>
+          <div class="p-6 text-left">
+            <p class="text-xs tracking-[0.2em] uppercase text-gold font-semibold mb-4">What's Included</p>
+            <ul class="space-y-3 text-sm text-navy/80">
+              <li class="diamond">18 holes with cart & complimentary driving range</li>
+              <li class="diamond"><strong>Breakfast:</strong> Deluxe Breakfast Buffet — scrambled eggs, sausage, bacon, fresh fruit, breakfast breads, juices & coffee</li>
+              <li class="diamond"><strong>Post-Round Specialty Buffet:</strong> Choice of Pasta Dinner, Taco Buffet, Backyard Barbeque, Slider Bar, or Classic Grilled Steak & Chicken</li>
+              <li class="diamond">4 Gold Drink Tickets per player (single liquor cocktails, beer & non-alcoholic)</li>
+              <li class="diamond">Clubhouse rental with full setup & teardown</li>
+              <li class="diamond"><strong>Golf Genius Live Mobile Scoring</strong></li>
+              <li class="diamond">Tournament administration</li>
+              <li class="diamond">2 Appetizer Trays (choice from full list, 100 servings each)</li>
+              <li class="diamond">Hole-in-one insurance & sponsor signage available — ask your Head Golf Professional</li>
+            </ul>
+            <div class="mt-8 pt-6 border-t text-center">
+              <p class="text-xs tracking-[0.2em] uppercase text-navy/50 mb-1">Food & Beverage Starting At</p>
+              <p class="font-serif text-4xl text-gold">$88<span class="text-base text-navy/50 font-sans">/player</span></p>
+              <p class="text-xs text-navy/40 mt-1">Golf rates provided upon inquiry.<br>+6% MI sales tax & 20% service charge on F&B.</p>
+            </div>
+            <a href="#inquire" onclick="preselectPackage('The Championship')" class="block mt-6 border-2 border-navy text-navy text-center py-3 text-sm tracking-[0.15em] uppercase font-semibold hover:bg-navy hover:text-white transition">Request This Package</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Custom callout -->
+      <div class="bg-navy text-white rounded-lg p-8 mt-10 max-w-4xl mx-auto">
+        <p><strong class="text-gold">Want something different?</strong> These packages are a starting point, not a ceiling. Contact our Head Golf Professional to mix and match menu items, adjust drink ticket quantities, or build a fully custom outing experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MENU ============ -->
+  <section id="menu" class="bg-navy py-20 px-4">
+    <div class="max-w-6xl mx-auto">
+      <p class="text-xs tracking-[0.3em] uppercase text-gold mb-3">Food & Beverage</p>
+      <h2 class="font-serif italic text-4xl sm:text-5xl mb-4">The Menu</h2>
+      <p class="text-white/60 max-w-2xl mb-10 leading-relaxed">One meal is required for all outings and events. Mix and match across categories to build your perfect day. All prices are per person unless noted. All food & beverage is subject to 6% MI sales tax and 20% service charge.</p>
+
+      <!-- Menu Tabs -->
+      <div class="flex flex-wrap gap-2 mb-8">
+        <button class="menu-tab active px-4 py-2 border border-white/20 text-sm tracking-wider uppercase transition hover:border-gold" onclick="switchTab('breakfast')">Breakfast</button>
+        <button class="menu-tab px-4 py-2 border border-white/20 text-sm tracking-wider uppercase transition hover:border-gold" onclick="switchTab('boxed-lunch')">Boxed Lunch</button>
+        <button class="menu-tab px-4 py-2 border border-white/20 text-sm tracking-wider uppercase transition hover:border-gold" onclick="switchTab('classic-buffets')">Classic Buffets</button>
+        <button class="menu-tab px-4 py-2 border border-white/20 text-sm tracking-wider uppercase transition hover:border-gold" onclick="switchTab('specialty-buffets')">Specialty Buffets</button>
+        <button class="menu-tab px-4 py-2 border border-white/20 text-sm tracking-wider uppercase transition hover:border-gold" onclick="switchTab('appetizers')">Appetizers</button>
+      </div>
+
+      <!-- Breakfast Panel -->
+      <div id="tab-breakfast" class="menu-panel active">
+        <p class="text-gold font-semibold underline mb-1">Start your event right</p>
+        <p class="text-white/40 text-sm italic mb-6">Price per person</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold">Donuts & Danishes</h4><span class="font-serif text-gold text-lg">$9.95</span></div>
+            <p class="text-white/60 text-sm">Assorted donuts, muffins, danishes, coffee & assorted juices</p>
+            <span class="inline-block mt-3 bg-gold/20 text-gold text-xs px-3 py-1 rounded">Included in The Ridge</span>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold">Premium Continental</h4><span class="font-serif text-gold text-lg">$12.95</span></div>
+            <p class="text-white/60 text-sm">Assorted donuts and muffins, yogurt cups, fresh cut fruit, assorted juices & coffee</p>
+            <span class="inline-block mt-3 bg-gold/20 text-gold text-xs px-3 py-1 rounded">Included in The Fairway</span>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold">Deluxe Breakfast Buffet</h4><span class="font-serif text-gold text-lg">$15.95</span></div>
+            <p class="text-white/60 text-sm">Scrambled eggs, sausage links, bacon, fresh cut fruit, assorted breakfast breads, assorted juices & coffee</p>
+            <span class="inline-block mt-3 bg-gold/20 text-gold text-xs px-3 py-1 rounded">Included in The Championship</span>
+          </div>
+        </div>
+        <div class="border border-white/10 rounded-lg p-5 mt-4 max-w-md">
+          <div class="flex justify-between items-start mb-2"><h4 class="font-semibold">Bloody Mary Bar</h4><span class="font-serif text-gold text-lg">$11.95</span></div>
+          <p class="text-white/60 text-sm">Zing Zang bloody mary mix, pickles, olives, banana peppers, cheese cubes, salami, celery, seasoning salt with Tito's vodka</p>
+          <p class="text-white/40 text-xs italic mt-2">* Price per single bloody mary drink — add to any breakfast option</p>
+        </div>
+      </div>
+
+      <!-- Boxed Lunch Panel -->
+      <div id="tab-boxed-lunch" class="menu-panel">
+        <p class="text-gold font-semibold underline mb-1">Keep the round moving</p>
+        <p class="text-white/40 text-sm italic mb-6">Price per person &middot; Served on-course during play</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold">Deli Wraps</h4><span class="font-serif text-gold text-lg">$13.95</span></div>
+            <p class="text-white/60 text-sm">Roasted turkey & shaved ham, topped with lettuce, onion & cheese. Packet of mayo and mustard. Also includes a bag of chips & a cookie.</p>
+            <span class="inline-block mt-3 bg-gold/20 text-gold text-xs px-3 py-1 rounded">Included in The Ridge</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Classic Buffets Panel -->
+      <div id="tab-classic-buffets" class="menu-panel">
+        <p class="text-gold font-semibold underline mb-1">Crowd-pleasing post-round favorites</p>
+        <p class="text-white/40 text-sm italic mb-6">Price per person &middot; Served post-round in the clubhouse</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold">Hot Dogs & Brats</h4><span class="font-serif text-gold text-lg">$11.95</span></div>
+            <p class="text-white/60 text-sm">Served with pasta salad, chips & dip, and an assorted dessert platter</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold">Pulled Pork & Sloppy Joes</h4><span class="font-serif text-gold text-lg">$16.95</span></div>
+            <p class="text-white/60 text-sm">Served with macaroni salad, chips & dip, and an assorted dessert platter</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold">Classic Burgers, Hot Dogs & Brats</h4><span class="font-serif text-gold text-lg">$16.95</span></div>
+            <p class="text-white/60 text-sm">Served with pasta salad, chips & dip, and an assorted dessert platter</p>
+            <span class="inline-block mt-3 bg-gold/20 text-gold text-xs px-3 py-1 rounded">Included in The Fairway</span>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold">Deli Sandwich Buffet</h4><span class="font-serif text-gold text-lg">$17.95</span></div>
+            <p class="text-white/60 text-sm">Build your own sandwich with ham, turkey, roast beef & your choice of cheese and toppings. Served with pasta salad, chips & dip, and an assorted dessert platter.</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold">Grilled Chicken, Classic Burgers & Hot Dogs</h4><span class="font-serif text-gold text-lg">$18.95</span></div>
+            <p class="text-white/60 text-sm">Served with pasta salad, chips & dip, and an assorted dessert platter</p>
+            <span class="inline-block mt-3 bg-gold/20 text-gold text-xs px-3 py-1 rounded">Included in The Fairway</span>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold">Beef Pot Roast</h4><span class="font-serif text-gold text-lg">$20.95</span></div>
+            <p class="text-white/60 text-sm">Served with redskin potatoes, green bean medley and an assorted dessert platter</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Specialty Buffets Panel -->
+      <div id="tab-specialty-buffets" class="menu-panel">
+        <p class="text-gold font-semibold underline mb-1">Elevated dining for memorable events</p>
+        <p class="text-white/40 text-sm italic mb-6">Price per person &middot; Premium post-round & banquet options</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold">Pasta Dinner</h4><span class="font-serif text-gold text-lg">$19.95</span></div>
+            <p class="text-white/60 text-sm">Cavatappi pasta with alfredo & marinara sauce, grilled chicken, sausage, assorted vegetable toppings. Served with garlic bread & a Caesar salad.</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold">Taco Buffet</h4><span class="font-serif text-gold text-lg">$20.95</span></div>
+            <p class="text-white/60 text-sm">Adobo chicken, chili beef, flour & corn tortillas & assorted toppings. Served with Mexican street corn casserole, black beans & chorizo, chips & warm queso, and an assorted dessert platter.</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold">Slider Bar</h4><span class="font-serif text-gold text-lg">$24.95</span></div>
+            <p class="text-white/60 text-sm">Chicken and beef sliders with a selection of cheese & toppings. Also includes French fries, chips & dip, and an assorted dessert platter.</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold">Backyard Barbeque</h4><span class="font-serif text-gold text-lg">$24.95</span></div>
+            <p class="text-white/60 text-sm">Bone-in chicken & pork ribs brushed with BBQ sauce. Served with roasted corn, warm corn bread, baked beans & an assorted dessert platter.</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5 ring-1 ring-gold/30">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold">Classic Grilled Steak & Chicken Breasts</h4><span class="font-serif text-gold text-lg">$26.95</span></div>
+            <p class="text-white/60 text-sm">Served with green beans, baked potatoes with toppings & an assorted dessert platter.</p>
+            <span class="inline-block mt-3 bg-gold/20 text-gold text-xs px-3 py-1 rounded">Included in The Championship</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Appetizers Panel -->
+      <div id="tab-appetizers" class="menu-panel">
+        <p class="text-gold font-semibold underline mb-1">Perfect for cocktail hours, receptions & awards ceremonies</p>
+        <p class="text-white/40 text-sm italic mb-6">Pricing by the tray &middot; 100 servings per tray</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold text-sm">Bruschetta</h4><span class="font-serif text-gold">$190</span></div>
+            <p class="text-white/60 text-xs">Classic tomato bruschetta on toasted crostini with fresh basil & garlic</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold text-sm">Hummus & Pita</h4><span class="font-serif text-gold">$190</span></div>
+            <p class="text-white/60 text-xs">House-made hummus served with warm pita bread & fresh vegetables</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold text-sm">Chili Chicken Bites</h4><span class="font-serif text-gold">$225</span></div>
+            <p class="text-white/60 text-xs">Crispy chicken bites tossed in a sweet chili glaze</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold text-sm">Fruit & Cheese Skewers</h4><span class="font-serif text-gold">$225</span></div>
+            <p class="text-white/60 text-xs">Fresh seasonal fruit and artisan cheese on skewers — elegant and crowd-pleasing</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold text-sm">Garlic Butter Cheese Curds</h4><span class="font-serif text-gold">$225</span></div>
+            <p class="text-white/60 text-xs">Golden fried Wisconsin cheese curds with garlic butter dipping sauce</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold text-sm">Vegetable Spring Rolls</h4><span class="font-serif text-gold">$225</span></div>
+            <p class="text-white/60 text-xs">Crispy spring rolls filled with roasted red peppers and seasonal vegetables</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold text-sm">Caprese Skewers</h4><span class="font-serif text-gold">$250</span></div>
+            <p class="text-white/60 text-xs">Fresh mozzarella, vine-ripened tomatoes & basil drizzled with balsamic glaze</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold text-sm">Coconut Shrimp</h4><span class="font-serif text-gold">$250</span></div>
+            <p class="text-white/60 text-xs">Golden coconut-crusted shrimp with sweet chili dipping sauce</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold text-sm">Deli Pinwheels</h4><span class="font-serif text-gold">$250</span></div>
+            <p class="text-white/60 text-xs">Assorted deli meats and cheeses rolled in flour tortillas and sliced</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold text-sm">Meatballs</h4><span class="font-serif text-gold">$250</span></div>
+            <p class="text-white/60 text-xs">Tender meatballs in a savory house sauce — served warm</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold text-sm">Mini Chicken Quesadillas</h4><span class="font-serif text-gold">$250</span></div>
+            <p class="text-white/60 text-xs">Grilled flour tortilla quesadillas with cheese and seasoned chicken filling</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold text-sm">Pizza & Breadsticks</h4><span class="font-serif text-gold">$250</span></div>
+            <p class="text-white/60 text-xs">Assorted mini pizzas and garlic breadsticks with marinara dipping sauce</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold text-sm">Southwest Rolls</h4><span class="font-serif text-gold">$250</span></div>
+            <p class="text-white/60 text-xs">Crispy rolls filled with seasoned chicken, black beans, corn & pepper jack cheese</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold text-sm">Shrimp Skewers</h4><span class="font-serif text-gold">$275</span></div>
+            <p class="text-white/60 text-xs">Grilled jumbo shrimp skewers with lemon herb butter and cocktail sauce</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold text-sm">Chicken Wings</h4><span class="font-serif text-gold">$300</span></div>
+            <p class="text-white/60 text-xs">Crispy chicken wings with your choice of buffalo, BBQ, or garlic parmesan sauce</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between items-start mb-2"><h4 class="font-semibold text-sm">Crab Cakes</h4><span class="font-serif text-gold">$300</span></div>
+            <p class="text-white/60 text-xs">Pan-seared Maryland-style crab cakes with remoulade sauce</p>
+          </div>
+        </div>
+        <p class="text-white/40 text-xs italic mt-4"><strong class="text-gold">Tray sizing:</strong> Each tray serves approximately 100 people. Order multiple trays of the same or different appetizers for larger groups.</p>
+      </div>
+
+      <!-- Included with every package -->
+      <div class="border border-white/10 rounded-lg p-6 mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-gold font-semibold mb-3">Included With Every Outing Package</p>
+          <ul class="text-white/60 text-sm space-y-1">
+            <li>China, silverware & glassware</li>
+            <li>Tables & chairs</li>
+            <li>Back patio & lawn access</li>
+            <li>Setup & teardown assistance</li>
+            <li>Microphone & speakers</li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-xs tracking-[0.2em] uppercase text-gold font-semibold mb-3">Pricing Policy</p>
+          <p class="text-white/60 text-sm">All food & beverage is subject to <strong class="text-white">6% Michigan sales tax</strong> and a <strong class="text-white">20% service charge</strong>.</p>
+          <p class="text-white/60 text-sm mt-1">Costs are subject to change prior to contract signing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DRINKS ============ -->
+  <section id="drinks" class="bg-cream text-navy py-20 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <p class="text-xs tracking-[0.3em] uppercase text-gold mb-3">Beverage Program</p>
+      <h2 class="font-serif italic text-4xl sm:text-5xl mb-4">Drink Tickets</h2>
+      <p class="text-navy/60 max-w-xl mx-auto mb-12">Pre-purchase drink tickets for your group in any quantity. Each tier includes all options from the tiers below it. Additional tickets may be purchased at the bar during the event.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white border-2 border-gold/30 rounded-lg p-8 text-center">
+          <p class="text-xs tracking-[0.2em] uppercase text-gold font-semibold mb-4">Bronze Ticket</p>
+          <p class="font-serif text-5xl text-gold">$4</p>
+          <p class="text-navy/50 text-sm mb-6">per ticket</p>
+          <div class="border-t pt-4 text-sm text-navy/70 space-y-2">
+            <p class="font-semibold border border-navy/20 rounded py-1">Domestic Beer</p>
+            <p>Non-Alcoholic Beverages</p>
+            <p>Soda, Water, Juice</p>
+          </div>
+        </div>
+        <div class="bg-white border-2 border-gold/30 rounded-lg p-8 text-center">
+          <p class="text-xs tracking-[0.2em] uppercase text-gold font-semibold mb-4">Silver Ticket</p>
+          <p class="font-serif text-5xl text-gold">$6</p>
+          <p class="text-navy/50 text-sm mb-6">per ticket</p>
+          <div class="border-t pt-4 text-sm text-navy/70 space-y-2">
+            <p class="font-semibold border border-navy/20 rounded py-1">Any Canned Beverage</p>
+            <p>Includes all Bronze options</p>
+            <p>Import & Craft Beer, Hard Seltzer</p>
+          </div>
+        </div>
+        <div class="bg-white border-2 border-gold/30 rounded-lg p-8 text-center">
+          <p class="text-xs tracking-[0.2em] uppercase text-gold font-semibold mb-4">Gold Ticket</p>
+          <p class="font-serif text-5xl text-gold">$8</p>
+          <p class="text-navy/50 text-sm mb-6">per ticket</p>
+          <div class="border-t pt-4 text-sm text-navy/70 space-y-2">
+            <p class="font-semibold border border-navy/20 rounded py-1">Single Liquor Cocktail</p>
+            <p>Includes all Silver & Bronze options</p>
+            <p>Mixed Drinks, Spirits</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ADD-ONS ============ -->
+  <section id="addons" class="bg-navy py-20 px-4">
+    <div class="max-w-6xl mx-auto">
+      <p class="text-xs tracking-[0.3em] uppercase text-gold mb-3">Enhancements</p>
+      <h2 class="font-serif italic text-4xl sm:text-5xl mb-4">Add-On Menu</h2>
+      <p class="text-white/60 max-w-2xl mb-12">Elevate your outing with venue upgrades and professional content creation. All add-ons can be included in any package or booked a la carte.</p>
+
+      <!-- Venue Upgrades -->
+      <div class="mb-12">
+        <h3 class="text-gold font-semibold text-lg mb-6">Venue Upgrades</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between mb-2"><h4 class="font-semibold text-sm">Tent Rental</h4><span class="font-serif text-gold">$500</span></div>
+            <p class="text-white/60 text-xs">Available weekdays only — not available Fri/Sat, April–October</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between mb-2"><h4 class="font-semibold text-sm">Colored Linen Napkins</h4><span class="font-serif text-gold">$1.50/person</span></div>
+            <p class="text-white/60 text-xs">Upgrade from standard white napkins</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between mb-2"><h4 class="font-semibold text-sm">Floor-Length Linens</h4><span class="font-serif text-gold">$4.00/table</span></div>
+            <p class="text-white/60 text-xs">Elegant floor-length table linens, per table</p>
+          </div>
+          <div class="border border-white/10 rounded-lg p-5">
+            <div class="flex justify-between mb-2"><h4 class="font-semibold text-sm">Bottled Water Station</h4><span class="font-serif text-gold">$3.50/person</span></div>
+            <p class="text-white/60 text-xs">Chilled bottled water on-course or in clubhouse</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Content Packages -->
+      <div>
+        <div class="flex items-center gap-3 mb-6">
+          <span class="bg-gold text-navy text-xs font-bold px-2 py-0.5 rounded">New in 2026</span>
+          <h3 class="text-gold font-semibold text-lg">Social Media & Content Packages</h3>
+        </div>
+        <p class="text-white/60 mb-6 max-w-2xl">Capture your outing with professional photography and drone footage — delivered for your social media, newsletters, websites, and sponsor materials.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl">
+          <div class="border border-white/10 rounded-lg p-6">
+            <p class="text-xs tracking-[0.2em] uppercase text-white/40 mb-1">Photography</p>
+            <h4 class="font-semibold text-lg mb-1">On-Course Photography</h4>
+            <p class="font-serif text-3xl text-gold mb-4">$1,500</p>
+            <ul class="text-white/60 text-sm space-y-2">
+              <li class="diamond">Professional photographer on-course during play</li>
+              <li class="diamond">50+ professionally edited, high-resolution images</li>
+              <li class="diamond">Private digital gallery delivered within 48 hours</li>
+              <li class="diamond">Full-resolution downloads — share on social media, newsletters & websites</li>
+              <li class="diamond">Perfect for sponsors, participants & post-event marketing</li>
+            </ul>
+          </div>
+          <div class="border border-gold/30 rounded-lg p-6 bg-white/5">
+            <p class="text-xs tracking-[0.2em] uppercase text-white/40 mb-1">Photography + Drone</p>
+            <h4 class="font-semibold text-lg mb-1">Full Content Package</h4>
+            <p class="font-serif text-3xl text-gold mb-4">$3,000</p>
+            <ul class="text-white/60 text-sm space-y-2">
+              <li class="diamond">Everything in the Photography Package</li>
+              <li class="diamond">FAA-licensed drone flyover footage of the course</li>
+              <li class="diamond">Professionally edited drone video highlight reel</li>
+              <li class="diamond">All content delivered for social media, newsletters & websites</li>
+              <li class="diamond">Stunning aerial perspective of your outing day</li>
+            </ul>
+            <p class="text-gold/60 text-xs italic mt-4 border-t border-gold/20 pt-3">Includes all photography — best value</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ VENUE ============ -->
+  <section id="venue" class="bg-cream text-navy py-20 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+        <div class="grid grid-cols-2 gap-3">
+          <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663475687824/iYbikBQSW28WwY2JQnBvcQ/QRGC-116_e18c4965.jpg" alt="Quail Ridge Golf Club course view" class="rounded-lg w-full h-48 object-cover">
+          <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663475687824/iYbikBQSW28WwY2JQnBvcQ/QRGC-130_70ec867b.jpg" alt="Quail Ridge Golf Club fairway" class="rounded-lg w-full h-48 object-cover">
+        </div>
+        <div>
+          <p class="text-xs tracking-[0.3em] uppercase text-gold mb-3">Your Venue</p>
+          <h2 class="font-serif italic text-4xl mb-6">Your Venue, Your Way</h2>
+          <p class="text-navy/60 mb-6 leading-relaxed">Our clubhouse and grounds are exclusively yours for the day. From the patio to the awards podium, our team handles setup and teardown so you can focus on your guests.</p>
+          <ul class="text-navy/70 text-sm space-y-2 grid grid-cols-2 gap-x-4">
+            <li class="diamond">China, silverware & glassware</li>
+            <li class="diamond">Tables & chairs for your full group</li>
+            <li class="diamond">Back patio & lawn access</li>
+            <li class="diamond">Assistance with setup & teardown</li>
+            <li class="diamond">Microphone & speaker system</li>
+            <li class="diamond">Space for awards ceremony & prizes</li>
+            <li class="diamond">Dedicated event coordinator on-site</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Photo gallery -->
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-3 mt-12">
+        <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663475687824/iYbikBQSW28WwY2JQnBvcQ/QRGC-101_7bbddf39.jpg" alt="Course view 1" class="rounded-lg w-full h-40 object-cover">
+        <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663475687824/iYbikBQSW28WwY2JQnBvcQ/QRGC-104_5cffffc2.jpg" alt="Course view 2" class="rounded-lg w-full h-40 object-cover">
+        <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663475687824/iYbikBQSW28WwY2JQnBvcQ/QRGC-131_3dc9a79a.jpg" alt="Course view 3" class="rounded-lg w-full h-40 object-cover">
+        <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663475687824/iYbikBQSW28WwY2JQnBvcQ/QRGC-166_a9d72b6f.jpg" alt="Course view 4" class="rounded-lg w-full h-40 object-cover">
+        <img src="https://d2xsxph8kpxj0f.cloudfront.net/310519663475687824/iYbikBQSW28WwY2JQnBvcQ/QRGC-247_d42f6e47.jpg" alt="Clubhouse" class="rounded-lg w-full h-40 object-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DETAILS ============ -->
+  <section id="details" class="bg-navy py-20 px-4">
+    <div class="max-w-5xl mx-auto">
+      <p class="text-xs tracking-[0.3em] uppercase text-gold mb-3">Good to Know</p>
+      <h2 class="font-serif italic text-4xl sm:text-5xl mb-12">Outing Details</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="border border-white/10 rounded-lg p-6">
+          <h3 class="text-gold font-semibold mb-3">Group Size</h3>
+          <p class="text-white/60 text-sm leading-relaxed">Ideal outings host between 92 and 132 golfers. Smaller groups can sometimes utilize a reverse shotgun format depending on availability.</p>
+        </div>
+        <div class="border border-white/10 rounded-lg p-6">
+          <h3 class="text-gold font-semibold mb-3">Shotgun Times</h3>
+          <p class="text-white/60 text-sm leading-relaxed">Weekend outings must shotgun by 8:00 AM. Weekday outings must shotgun by 9:30 AM.</p>
+        </div>
+        <div class="border border-white/10 rounded-lg p-6">
+          <h3 class="text-gold font-semibold mb-3">Weekend Availability</h3>
+          <p class="text-white/60 text-sm leading-relaxed">Weekend outings are limited to preserve availability for members and public play. We typically host only 2–3 weekend outings per month.</p>
+        </div>
+        <div class="border border-white/10 rounded-lg p-6">
+          <h3 class="text-gold font-semibold mb-3">Securing Your Date</h3>
+          <p class="text-white/60 text-sm leading-relaxed">A signed contract and a $500 deposit are required to secure your date. Contact our Head Golf Professional to check availability.</p>
+        </div>
+        <div class="border border-white/10 rounded-lg p-6">
+          <h3 class="text-gold font-semibold mb-3">Food & Beverage Policy</h3>
+          <p class="text-white/60 text-sm leading-relaxed">One meal provided by Quail Ridge is required for all outings. All F&B pricing is subject to 6% Michigan sales tax and a 20% service charge.</p>
+        </div>
+        <div class="border border-white/10 rounded-lg p-6">
+          <h3 class="text-gold font-semibold mb-3">Golf Rates</h3>
+          <p class="text-white/60 text-sm leading-relaxed">Green fees and cart fees are quoted upon inquiry. Rates vary by day of week, time of year, and group size. Contact our Head Golf Professional for current pricing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ INQUIRY FORM ============ -->
+  <section id="inquire" class="cta-bg py-20 px-4">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-10">
+        <p class="text-xs tracking-[0.3em] uppercase text-gold mb-3">Let's Make It Happen</p>
+        <h2 class="font-serif italic text-4xl sm:text-5xl mb-4">Request Your Outing</h2>
+        <p class="text-white/70 max-w-xl mx-auto">Tell us about your event and our Head Golf Professional will put together a custom quote within 48 hours.</p>
+      </div>
+
+      <form id="outing-form" class="bg-navy/80 backdrop-blur-sm rounded-xl p-6 sm:p-10 border border-white/10 space-y-6">
+
+        <!-- Row 1: Contact Info -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs tracking-wider uppercase text-gold mb-2">Your Name *</label>
+            <input type="text" name="name" required class="w-full bg-white/5 border border-white/20 rounded px-4 py-3 text-white text-sm placeholder-white/30" placeholder="John Smith">
+          </div>
+          <div>
+            <label class="block text-xs tracking-wider uppercase text-gold mb-2">Company / Organization</label>
+            <input type="text" name="company" class="w-full bg-white/5 border border-white/20 rounded px-4 py-3 text-white text-sm placeholder-white/30" placeholder="Acme Corp">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs tracking-wider uppercase text-gold mb-2">Email Address *</label>
+            <input type="email" name="email" required class="w-full bg-white/5 border border-white/20 rounded px-4 py-3 text-white text-sm placeholder-white/30" placeholder="john@example.com">
+          </div>
+          <div>
+            <label class="block text-xs tracking-wider uppercase text-gold mb-2">Phone Number *</label>
+            <input type="tel" name="phone" required class="w-full bg-white/5 border border-white/20 rounded px-4 py-3 text-white text-sm placeholder-white/30" placeholder="(555) 123-4567">
+          </div>
+        </div>
+
+        <!-- Row 2: Event Details -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div>
+            <label class="block text-xs tracking-wider uppercase text-gold mb-2">Preferred Date(s) *</label>
+            <input type="text" name="dates" required class="w-full bg-white/5 border border-white/20 rounded px-4 py-3 text-white text-sm placeholder-white/30" placeholder="e.g. June 15 or July weekday">
+          </div>
+          <div>
+            <label class="block text-xs tracking-wider uppercase text-gold mb-2">Day Preference</label>
+            <select name="day_preference" class="w-full bg-white/5 border border-white/20 rounded px-4 py-3 text-white text-sm">
+              <option value="" class="bg-navy">Select...</option>
+              <option value="Weekday" class="bg-navy">Weekday</option>
+              <option value="Weekend" class="bg-navy">Weekend</option>
+              <option value="Flexible" class="bg-navy">Flexible</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs tracking-wider uppercase text-gold mb-2">Estimated Group Size *</label>
+            <input type="text" name="group_size" required class="w-full bg-white/5 border border-white/20 rounded px-4 py-3 text-white text-sm placeholder-white/30" placeholder="e.g. 100 golfers">
+          </div>
+        </div>
+
+        <!-- Row 3: Package & Event Type -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs tracking-wider uppercase text-gold mb-2">Package Interest</label>
+            <select name="package" id="package-select" class="w-full bg-white/5 border border-white/20 rounded px-4 py-3 text-white text-sm">
+              <option value="" class="bg-navy">Select a package...</option>
+              <option value="The Ridge" class="bg-navy">The Ridge ($37/player F&B)</option>
+              <option value="The Fairway" class="bg-navy">The Fairway ($55/player F&B)</option>
+              <option value="The Championship" class="bg-navy">The Championship ($88/player F&B)</option>
+              <option value="Custom" class="bg-navy">Custom — build my own</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs tracking-wider uppercase text-gold mb-2">Event Type</label>
+            <select name="event_type" class="w-full bg-white/5 border border-white/20 rounded px-4 py-3 text-white text-sm">
+              <option value="" class="bg-navy">Select type...</option>
+              <option value="Corporate Outing" class="bg-navy">Corporate Outing</option>
+              <option value="Charity Tournament" class="bg-navy">Charity / Fundraiser</option>
+              <option value="Team Building" class="bg-navy">Team Building Event</option>
+              <option value="Bachelor Party" class="bg-navy">Bachelor / Group Party</option>
+              <option value="Club / League" class="bg-navy">Club / League Event</option>
+              <option value="Other" class="bg-navy">Other</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Row 4: Additional Details -->
+        <div>
+          <label class="block text-xs tracking-wider uppercase text-gold mb-2">Anything else we should know?</label>
+          <textarea name="message" rows="4" class="w-full bg-white/5 border border-white/20 rounded px-4 py-3 text-white text-sm placeholder-white/30 resize-none" placeholder="Meal preferences, special requests, budget range, questions..."></textarea>
+        </div>
+
+        <!-- Honeypot -->
+        <input type="text" name="_honey" style="display:none" tabindex="-1">
+
+        <!-- Submit -->
+        <div class="text-center pt-2">
+          <button type="submit" id="submit-btn" class="bg-gold text-navy px-10 py-4 text-sm tracking-[0.15em] uppercase font-bold hover:bg-gold-light transition rounded">
+            Request My Custom Quote
+          </button>
+          <p class="text-white/30 text-xs mt-4">We'll respond within 48 hours with a personalized quote for your event.</p>
+        </div>
+      </form>
+
+      <!-- Success message -->
+      <div id="form-success" class="hidden bg-navy/80 backdrop-blur-sm rounded-xl p-10 border border-gold/30 text-center">
+        <div class="text-gold text-5xl mb-4">&#10003;</div>
+        <h3 class="font-serif italic text-3xl mb-3">Request Received!</h3>
+        <p class="text-white/70 max-w-md mx-auto">Thanks for your interest in hosting your outing at Quail Ridge. Kyle will review your details and get back to you with a custom quote within 48 hours.</p>
+        <p class="text-white/40 text-sm mt-4">Questions in the meantime? Call (616) 676-2000 x4</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="bg-navy border-t border-white/10 py-12 px-4 text-center">
+    <p class="font-serif italic text-2xl text-gold mb-3">Quail Ridge Golf Club</p>
+    <p class="text-white/50 text-sm">kyle@quailridgegc.com &middot; (616) 676-2000 x4</p>
+    <p class="text-white/50 text-sm mt-1">8375 36th St. SE, Ada, Michigan 49301</p>
+    <p class="text-white/30 text-xs mt-6">All Food & Beverage subject to 6% MI sales tax and 20% service charge. Prices subject to change prior to contract signing.</p>
+    <p class="text-white/30 text-xs mt-1">Golf rates are provided upon inquiry. A signed contract and $500 deposit are required to secure your outing date.</p>
+    <p class="text-white/20 text-xs mt-4">&copy; 2026 Quail Ridge Golf Club. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+    function closeMobile() {
+      document.getElementById('mobile-menu').classList.add('hidden');
+    }
+
+    // Menu tabs
+    function switchTab(tabId) {
+      document.querySelectorAll('.menu-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.menu-tab').forEach(t => t.classList.remove('active'));
+      document.getElementById('tab-' + tabId).classList.add('active');
+      event.target.classList.add('active');
+    }
+
+    // Pre-select package from CTA buttons
+    function preselectPackage(pkg) {
+      setTimeout(() => {
+        const select = document.getElementById('package-select');
+        if (select) {
+          for (let opt of select.options) {
+            if (opt.value === pkg) {
+              select.value = pkg;
+              break;
+            }
+          }
+        }
+      }, 500);
+    }
+
+    // Form submission via Formsubmit.co
+    document.getElementById('outing-form').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const btn = document.getElementById('submit-btn');
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+
+      const formData = new FormData(this);
+      formData.append('_subject', 'New Golf Outing Inquiry — Quail Ridge GC');
+      formData.append('_template', 'table');
+      formData.append('_captcha', 'false');
+
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/kyle@quailridgegc.com', {
+          method: 'POST',
+          headers: { 'Accept': 'application/json' },
+          body: formData
+        });
+        const data = await res.json();
+        if (data.success === 'true' || data.success === true) {
+          document.getElementById('outing-form').classList.add('hidden');
+          document.getElementById('form-success').classList.remove('hidden');
+        } else {
+          btn.textContent = 'Request My Custom Quote';
+          btn.disabled = false;
+          alert('Something went wrong. Please try again or call us at (616) 676-2000 x4.');
+        }
+      } catch (err) {
+        btn.textContent = 'Request My Custom Quote';
+        btn.disabled = false;
+        alert('Something went wrong. Please try again or call us at (616) 676-2000 x4.');
+      }
+    });
+  </script>
+
+</body>
+</html>
